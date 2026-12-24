@@ -1,0 +1,16 @@
+{
+  "id": "lightsout",
+  "title": "LIGHTS OUT",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Press a light and it changes, with the ones beside, above and below it. Turn them all off in as few moves as you can. Three boards, 5 x 5, 7 x 7 and 9 x 9, each with its own top five.",
+  "genre": "Puzzle",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "D-pad", "action": "Move the hand; on the title, up and down choose the level"},
+    {"control": "A", "action": "Press a light; choose"},
+    {"control": "B", "action": "On the title: the high scores. In the menu: back to the puzzle"},
+    {"control": "START / SELECT", "action": "The menu: new game, reset, main menu"},
+    {"control": "START (hold 3 s)", "action": "Back to the game menu"}
+  ]
+}
