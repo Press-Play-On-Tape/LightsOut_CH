@@ -29,12 +29,18 @@ void TitleScreenState::activate() {
 //
 GameStateType TitleScreenState::update(GameStateType currentState, GameCookie *cookie) {
 
-    uint8_t level = cookie->level;
+    // Easy, normal, hard, scores. On scores, the level stays the last one chosen.
 
-    if (Utils::pressed(UP_BUTTON) && cookie->level > 0)                          cookie->level--;
-    if (Utils::pressed(DOWN_BUTTON) && cookie->level < Constants::Levels - 1)    cookie->level++;
+    uint8_t choice = this->scores ? Constants::Levels : cookie->level;
+    uint8_t old = choice;
 
-    if (level != cookie->level) {
+    if (Utils::pressed(UP_BUTTON) && choice > 0)                        choice--;
+    if (Utils::pressed(DOWN_BUTTON) && choice < Constants::Levels)      choice++;
+
+    if (choice != old) {
+
+        this->scores = (choice == Constants::Levels);
+        if (!this->scores) cookie->level = choice;
 
         for (uint8_t i = 0; i < 5; i++) Effects::sparks(38 + (i * 13), Layout::TitleLevelY, 3, Effects::brightColour(i));
 
@@ -44,12 +50,12 @@ GameStateType TitleScreenState::update(GameStateType currentState, GameCookie *c
     if (this->counter == SpotlightOn) Sound::lamp();
     if (this->counter > SpotlightOn && this->counter % 3 == 0) Effects::dust();
 
-    if (Utils::pressed(A_BUTTON)) {
+    if (Utils::pressed(A_BUTTON) && !this->scores) {
 
         currentState = GameStateType::PlayGame_Activate;
 
     }
-    else if (Utils::pressed(B_BUTTON)) {
+    else if (Utils::pressed(A_BUTTON | B_BUTTON)) {
 
         cookie->setLastMoves(Constants::NoMoves);
         currentState = GameStateType::HighScore_Activate;
@@ -66,8 +72,8 @@ GameStateType TitleScreenState::update(GameStateType currentState, GameCookie *c
 //
 void TitleScreenState::render(GameCookie *cookie) {
 
-    uint8_t level = cookie->level;
-    uint8_t arrowX = Layout::TitleArrowX[level];
+    uint8_t choice = this->scores ? Constants::Levels : cookie->level;
+    uint8_t arrowX = Layout::TitleArrowX[choice];
 
     gfx_clear(Colour::Black);
 
@@ -77,9 +83,9 @@ void TitleScreenState::render(GameCookie *cookie) {
     bool off = this->counter < SpotlightOn || (blink >= 200 && blink < 203) || (blink >= 212 && blink < 214);
 
     Utils::sprite(Images::Title, 0, 0, off ? SpotlightOff : nullptr);
-    Utils::sprite(Images::LevelTexts[level], Layout::LevelX, Layout::TitleLevelY);
-    Utils::sprite(level == 0 ? Images::Arrow_Up_Dark : Images::Arrow_Up, arrowX, Layout::TitleArrowUpY);
-    Utils::sprite(level == Constants::Levels - 1 ? Images::Arrow_Down_Dark : Images::Arrow_Down, arrowX, Layout::TitleArrowDownY);
+    Utils::sprite(Images::LevelTexts[choice], Layout::LevelX, Layout::TitleLevelY);
+    Utils::sprite(choice == 0 ? Images::Arrow_Up_Dark : Images::Arrow_Up, arrowX, Layout::TitleArrowUpY);
+    Utils::sprite(choice == Constants::Levels ? Images::Arrow_Down_Dark : Images::Arrow_Down, arrowX, Layout::TitleArrowDownY);
 
     Effects::render();
 

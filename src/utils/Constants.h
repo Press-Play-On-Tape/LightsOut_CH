@@ -43,7 +43,7 @@ namespace Layout {
 
     constexpr uint8_t LevelX = (Screen - Images::LevelText_Easy_Width) / 2;
     constexpr uint8_t TitleLevelY = 113;
-    constexpr uint8_t TitleArrowX[Constants::Levels] = { LevelX + 71, LevelX + 85, LevelX + 71, };  // after the word
+    constexpr uint8_t TitleArrowX[Constants::Levels + 1] = { LevelX + 71, LevelX + 85, LevelX + 71, LevelX + 85, };  // after the word
     constexpr uint8_t TitleArrowUpY = TitleLevelY + 1;
     constexpr uint8_t TitleArrowDownY = TitleLevelY + 7;
 
@@ -80,6 +80,9 @@ namespace Layout {
     // --- the high scores: the panels, MOVES and NAME are art/HighScore.png
 
     constexpr uint8_t HighScoreLevelY = 8;
+    constexpr uint8_t HighScoreArrowLeftX = LevelX - 9;     // either side of the longest name
+    constexpr uint8_t HighScoreArrowRightX = LevelX + Images::LevelText_Easy_Width + 6;
+    constexpr uint8_t HighScoreArrowY = HighScoreLevelY + 4;
     constexpr uint8_t Top5X = (Screen - Images::Top5Scores_Width) / 2;
     constexpr uint8_t Top5Y = 26;
     constexpr uint8_t EnterX = (Screen - Images::EnterInitials_Width) / 2;

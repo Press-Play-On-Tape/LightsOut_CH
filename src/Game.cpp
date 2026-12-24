@@ -71,7 +71,8 @@ void Game::loop(void) {
             break;
 
         case GameStateType::HighScore_Activate: 
-            this->highScoreState.activate();
+            // From SCORES on the title, easy first; from a game, or B on a level, that level.
+            this->highScoreState.activate(this->titleScreenState.isOnScores() ? 0 : this->cookie->level);
             this->currentState = GameStateType::HighScore;
             [[fallthrough]];
 

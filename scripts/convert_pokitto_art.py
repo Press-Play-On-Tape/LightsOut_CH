@@ -452,11 +452,35 @@ def level_text(rel):
     return [list(rows[0])] + rows
 
 
+def level_scores():
+    """SCORES, after HARD on the title: tiles from the level names, and a C to go with them."""
+    easy, normal = level_text("LevelText_00.png"), level_text("LevelText_01.png")
+    out = blank(82, len(easy))
+    for i, (src, x) in enumerate(((easy, 42), (normal, 14), (normal, 14), (normal, 28), (easy, 14), (easy, 42))):
+        paste(out, [row[x:x + 12] for row in src], i * 14, 0)
+    for y in (4, 5, 6):                                 # the first O, opened: C
+        fill(out, 14 + 5, y, 5, 1, PAPER)
+    return out
+
+
+def arrow_side(right, c):
+    """The arrows either side of the level on the high scores: the title's, on their sides."""
+    out = blank(3, 5)
+    for y, n in enumerate((1, 2, 3, 2, 1)):
+        fill(out, 0 if right else 3 - n, y, n, 1, c)
+    return out
+
+
 PICTURES = {
     "Title": title,
     "LevelText_Easy": lambda: level_text("LevelText_00.png"),
     "LevelText_Normal": lambda: level_text("LevelText_01.png"),
     "LevelText_Hard": lambda: level_text("LevelText_02.png"),
+    "LevelText_Scores": level_scores,
+    "Arrow_Left": lambda: arrow_side(False, LTGREY),
+    "Arrow_Left_Dark": lambda: arrow_side(False, DKGREY),
+    "Arrow_Right": lambda: arrow_side(True, LTGREY),
+    "Arrow_Right_Dark": lambda: arrow_side(True, DKGREY),
     "Arrow_Up": lambda: load("Arrow_Up.png", clear=(BLACK,)),
     "Arrow_Up_Dark": lambda: load("Arrow_Up_Dark.png", clear=(BLACK,)),
     "Arrow_Down": lambda: load("Arrow_Down.png", clear=(BLACK,)),

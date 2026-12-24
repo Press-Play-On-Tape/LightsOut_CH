@@ -16,6 +16,7 @@ namespace Images {
 
     static const uint8_t * const Menu_Options[] = { Menu_NewGame, Menu_Reset, Menu_Hint, Menu_MainMenu, };
 
-    static const uint8_t * const LevelTexts[] = { LevelText_Easy, LevelText_Normal, LevelText_Hard, };
+    // The title's choices: the levels, then the high scores.
+    static const uint8_t * const LevelTexts[] = { LevelText_Easy, LevelText_Normal, LevelText_Hard, LevelText_Scores, };
 
 }

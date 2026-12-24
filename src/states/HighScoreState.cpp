@@ -8,8 +8,9 @@
 // ----------------------------------------------------------------------------
 //  Initialise state ..
 //
-void HighScoreState::activate() {
+void HighScoreState::activate(uint8_t level) {
 
+    this->level = level;
     this->cursor = 0;
     Effects::clear();
 
@@ -49,9 +50,12 @@ GameStateType HighScoreState::update(GameStateType currentState, GameCookie *coo
         }
 
     }
-    else if (Utils::pressed(A_BUTTON | B_BUTTON)) {
+    else {
 
-        currentState = GameStateType::TitleScreen_Activate;
+        if (Utils::pressed(LEFT_BUTTON) && this->level > 0)                                 this->level--;
+        if (Utils::pressed(RIGHT_BUTTON) && this->level < Constants::Levels - 1)            this->level++;
+
+        if (Utils::pressed(A_BUTTON | B_BUTTON)) currentState = GameStateType::TitleScreen_Activate;
 
     }
 
@@ -67,7 +71,7 @@ void HighScoreState::render(GameCookie *cookie) {
 
     bool flash = Utils::getFrameCountHalf(32);
     uint8_t index = cookie->getLastMovesIndex();
-    uint8_t level = cookie->level;
+    uint8_t level = this->level;
 
     Utils::sprite(Images::HighScore, 0, 0);
     Effects::render();                      // behind the letters
@@ -80,6 +84,8 @@ void HighScoreState::render(GameCookie *cookie) {
     else {
 
         Utils::sprite(Images::LevelTexts[level], Layout::LevelX, Layout::HighScoreLevelY);
+        Utils::sprite(level == 0 ? Images::Arrow_Left_Dark : Images::Arrow_Left, Layout::HighScoreArrowLeftX, Layout::HighScoreArrowY);
+        Utils::sprite(level == Constants::Levels - 1 ? Images::Arrow_Right_Dark : Images::Arrow_Right, Layout::HighScoreArrowRightX, Layout::HighScoreArrowY);
         Utils::sprite(Images::Top5Scores, Layout::Top5X, Layout::Top5Y);
 
     }

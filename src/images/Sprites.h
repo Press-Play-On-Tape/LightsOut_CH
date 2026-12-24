@@ -10,6 +10,14 @@ namespace Images {
     constexpr uint8_t Arrow_Down_Width = 5, Arrow_Down_Height = 4;
     extern const uint8_t Arrow_Down_Dark[];             // 5 x 4
     constexpr uint8_t Arrow_Down_Dark_Width = 5, Arrow_Down_Dark_Height = 4;
+    extern const uint8_t Arrow_Left[];                  // 3 x 5
+    constexpr uint8_t Arrow_Left_Width = 3, Arrow_Left_Height = 5;
+    extern const uint8_t Arrow_Left_Dark[];             // 3 x 5
+    constexpr uint8_t Arrow_Left_Dark_Width = 3, Arrow_Left_Dark_Height = 5;
+    extern const uint8_t Arrow_Right[];                 // 3 x 5
+    constexpr uint8_t Arrow_Right_Width = 3, Arrow_Right_Height = 5;
+    extern const uint8_t Arrow_Right_Dark[];            // 3 x 5
+    constexpr uint8_t Arrow_Right_Dark_Width = 3, Arrow_Right_Dark_Height = 5;
     extern const uint8_t Arrow_Up[];                    // 5 x 4
     constexpr uint8_t Arrow_Up_Width = 5, Arrow_Up_Height = 4;
     extern const uint8_t Arrow_Up_Dark[];               // 5 x 4
@@ -73,6 +81,8 @@ namespace Images {
     constexpr uint8_t LevelText_Hard_Width = 82, LevelText_Hard_Height = 13;
     extern const uint8_t LevelText_Normal[];            // 82 x 13
     constexpr uint8_t LevelText_Normal_Width = 82, LevelText_Normal_Height = 13;
+    extern const uint8_t LevelText_Scores[];            // 82 x 13
+    constexpr uint8_t LevelText_Scores_Width = 82, LevelText_Scores_Height = 13;
     extern const uint8_t Menu[];                        // 72 x 61
     constexpr uint8_t Menu_Width = 72, Menu_Height = 61;
     extern const uint8_t Menu_Hint[];                   // 64 x 12

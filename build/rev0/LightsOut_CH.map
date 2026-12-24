@@ -291,9 +291,9 @@ Archive member included to satisfy reference by file (symbol)
 /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libnosys.a(read.o)
                               /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-readr.o) (_read)
 /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-memcmp.o)
-                              /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o (memcmp)
+                              /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o (memcmp)
 /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imacxw/ilp32/libgcc.a(save-restore.o)
-                              /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o (__riscv_save_12)
+                              /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o (__riscv_save_12)
 
 Allocating common symbols
 Common symbol       size              file
@@ -302,33 +302,33 @@ errno               0x4               /Users/simonholmes/Library/Arduino15/packa
 
 Discarded input sections
 
- .text          0x0000000000000000        0x0 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .data          0x0000000000000000        0x0 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .bss           0x0000000000000000        0x0 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+ .text          0x0000000000000000        0x0 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .data          0x0000000000000000        0x0 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .bss           0x0000000000000000        0x0 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .gnu.linkonce.r.chgfx.copywords
-                0x0000000000000000       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000000000       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN5Print11printNumberEmh
-                0x0000000000000000       0x70 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000000000       0x70 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZNK9IPAddress7printToER5Print
-                0x0000000000000000       0x56 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .text._sbrk    0x0000000000000000       0x2e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .text._write   0x0000000000000000       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000000000       0x56 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .text._sbrk    0x0000000000000000       0x2e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .text._write   0x0000000000000000       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .data.AHBPrescTable
-                0x0000000000000000       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000000000       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .data.APBAHBPrescTable
-                0x0000000000000000       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000000000       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss.CTLR2_tmp
-                0x0000000000000000        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000000000        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss.NVIC_Priority_Group
-                0x0000000000000000        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000000000        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL9scoreWaitE
-                0x0000000000000000        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000000000        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZZ18gfx_directFillRecthhhhtE6colour
-                0x0000000000000000        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000000000        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sdata.CFGHR_tmpA
-                0x0000000000000000        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000000000        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sdata.curbrk.4262
-                0x0000000000000000        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000000000        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text          0x0000000000000000        0x0 /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
  .data          0x0000000000000000        0x0 /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
  .bss           0x0000000000000000        0x0 /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
@@ -874,7 +874,7 @@ Linker script and memory map
                 0x000000000000c700                __FLASH_SIZE = 0xc700
                 0x00000000000047f0                __RAM_SIZE = 0x47f0
 START GROUP
-LOAD /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+LOAD /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
 LOAD /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/CHGame.a
 LOAD /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/CHGfx.a
 LOAD /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libprintf.a
@@ -914,7 +914,7 @@ END GROUP
                 0x0000000000003100                . = ALIGN (0x40)
  *fill*         0x00000000000030e0       0x20 
 
-.text           0x0000000000003100     0x6fd8
+.text           0x0000000000003100     0x71d0
                 0x0000000000003100                . = ALIGN (0x4)
  *(.text)
  .text          0x0000000000003100       0xa8 /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-memset.o)
@@ -948,502 +948,512 @@ END GROUP
                 0x00000000000031fc                __riscv_restore_2
  *(.text.*)
  .text._ZNK6CHGame6repeatEhhh.constprop.46
-                0x0000000000003208       0x36 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003208       0x36 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZNK13PlayGameState10isCompleteEv.constprop.33
-                0x000000000000323e       0x46 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000323e       0x46 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN13PlayGameState10toggleCellE5Point.constprop.32
-                0x0000000000003284       0xa2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003284       0xa2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN5audio6melodyERKNS_6MelodyEb.constprop.28
-                0x0000000000003326       0x46 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003326       0x46 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZNK13PlayGameState6centreEhh.constprop.26
-                0x000000000000336c       0x4e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000336c       0x4e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text.CDC_ep2_answer.constprop.6
-                0x00000000000033ba       0x2c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000033ba       0x2c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text.delay.part.0
-                0x00000000000033e6       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000033e6       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text.USB_EP0_copyDescr
-                0x0000000000003400       0x30 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003400       0x30 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text.USB_EP_init
-                0x0000000000003430       0x68 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003430       0x68 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text.string_to_utf16le_descriptor
-                0x0000000000003498       0x1e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003498       0x1e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text.uint32_to_hex_string
-                0x00000000000034b6       0x3e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000034b6       0x3e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text.CDC_flush
-                0x00000000000034f4       0x36 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000034f4       0x36 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._Z19_gpio_exti_callbackt
-                0x000000000000352a       0x2a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000352a       0x2a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text.getCurrentMicros
-                0x0000000000003554       0x62 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003554       0x62 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text.EXTI_GetITStatus
-                0x00000000000035b6       0x1e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000035b6       0x1e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN6Stream9timedReadEv
-                0x00000000000035d4       0x34 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000035d4       0x34 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN6Stream14readBytesUntilEcPcj
-                0x0000000000003608       0x2e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003608       0x2e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN6Stream9readBytesEPcj
-                0x0000000000003636       0x2e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003636       0x2e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN5Print5writeEPKhj
-                0x0000000000003664       0x2e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003664       0x2e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN3wch6usbcdc13USBSerialCH325writeEh
-                0x0000000000003692       0x78 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003692       0x78 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN3wch6usbcdc13USBSerialCH325flushEv
-                0x000000000000370a        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000370a        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN3wch6usbcdc13USBSerialCH324peekEv
-                0x0000000000003712        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003712        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN3wch6usbcdc13USBSerialCH324readEv
-                0x0000000000003716       0x54 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003716       0x54 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN3wch6usbcdc13USBSerialCH329availableEv
-                0x000000000000376a        0x6 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000376a        0x6 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN5Print17availableForWriteEv
-                0x0000000000003770        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003770        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._Z9gfx_vlineiiih
-                0x0000000000003774       0x88 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003774       0x88 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._Z12gfx_fillRectiiiih
-                0x00000000000037fc       0x66 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000037fc       0x66 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._Z9gfx_clearh.constprop.19
-                0x0000000000003862       0x3e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003862       0x3e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._Z12gfx_getPixelii
-                0x00000000000038a0       0x34 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000038a0       0x34 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._Z11gfx_setClipiiii
-                0x00000000000038d4       0x64 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000038d4       0x64 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._Z9gfx_data8h
-                0x0000000000003938       0x44 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003938       0x44 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._Z7gfx_cmdh
-                0x000000000000397c       0x80 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000397c       0x80 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZL12rstDriveHighv
-                0x00000000000039fc       0x26 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000039fc       0x26 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN4saveL5crc32EPKhm
-                0x0000000000003a22       0x34 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003a22       0x34 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN3pal6commitEv
-                0x0000000000003a56       0xa4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003a56       0xa4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN3pal4initEPKt
-                0x0000000000003afa       0x2c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003afa       0x2c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._Z18chgame_readButtonsv
-                0x0000000000003b26       0x64 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003b26       0x64 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN2fx3rndEv
-                0x0000000000003b8a       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003b8a       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN2fx4isinEi
-                0x0000000000003ba6       0x3e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003ba6       0x3e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN5audioL4playEht
-                0x0000000000003be4       0x70 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003be4       0x70 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN5audioL12melodyPlayerEb
-                0x0000000000003c54       0xce /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003c54       0xce /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN5audioL4toneEtb
-                0x0000000000003d22       0x98 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003d22       0x98 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN7Effects6renderEv
-                0x0000000000003dba      0x1f8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003dba      0x1f8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN7Effects5clearEv
-                0x0000000000003fb2       0x14 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003fb2       0x14 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN7EffectsL3addEsssshhNS_4KindE
-                0x0000000000003fc6       0x3c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000003fc6       0x3c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN7Effects9explosionEssh
-                0x0000000000004002       0x78 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000004002       0x78 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN7Effects6sparksEsshh
-                0x000000000000407a       0x7a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000407a       0x7a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZZNK13PlayGameState13renderOutlineE5PointhhENKUlaaE_clEaa
-                0x00000000000040f4       0x44 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000040f4       0x44 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZNK13PlayGameState13renderOutlineE5Pointhh.constprop.43
-                0x0000000000004138      0x1e6 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000004138      0x1e6 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN5UtilsL6spriteEPKhssS1_.lto_priv.84
-                0x000000000000431e       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000431e       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN5UtilsL7pressedEh.lto_priv.88
-                0x000000000000432e       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000432e       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN10GameCookie12setLastMovesEt
-                0x0000000000004348       0x94 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000004348       0x94 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN6Solver4Bits3setEh
-                0x00000000000043dc       0x16 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000043dc       0x16 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZNK6Solver4Bits3getEh
-                0x00000000000043f2       0x12 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000043f2       0x12 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .text._ZN13PlayGameState12createPuzzleEv.constprop.30
-                0x0000000000004404       0xf8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .text.startup._GLOBAL__I_65535_0_LightsOut_CH.ino.cpp.o.6420
-                0x00000000000044fc       0x4a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .text._init    0x0000000000004546        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x0000000000004546                _init
+                0x0000000000004404       0xfc /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .text.startup._GLOBAL__I_65535_0_LightsOut_CH.ino.cpp.o.6437
+                0x0000000000004500       0x4e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .text._init    0x000000000000454e        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x000000000000454e                _init
  .text.USBFS_IRQHandler
-                0x0000000000004548      0x42c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x0000000000004548                USBFS_IRQHandler
+                0x0000000000004550      0x42c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x0000000000004550                USBFS_IRQHandler
  .text.SystemInit
-                0x0000000000004974       0x42 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x0000000000004974                SystemInit
+                0x000000000000497c       0x42 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x000000000000497c                SystemInit
  .text.startup.main
-                0x00000000000049b6     0x2300 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x00000000000049b6                main
+                0x00000000000049be     0x23a4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x00000000000049be                main
  .text.EXTI25_16_IRQHandler
-                0x0000000000006cb6       0x34 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x0000000000006cb6                EXTI25_16_IRQHandler
+                0x0000000000006d62       0x34 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x0000000000006d62                EXTI25_16_IRQHandler
  .text.EXTI15_8_IRQHandler
-                0x0000000000006cea       0x3a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x0000000000006cea                EXTI15_8_IRQHandler
+                0x0000000000006d96       0x3a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x0000000000006d96                EXTI15_8_IRQHandler
  .text.EXTI7_0_IRQHandler
-                0x0000000000006d24       0x38 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x0000000000006d24                EXTI7_0_IRQHandler
+                0x0000000000006dd0       0x38 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x0000000000006dd0                EXTI7_0_IRQHandler
  .text.SysTick_Handler
-                0x0000000000006d5c      0x102 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x0000000000006d5c                SysTick_Handler
+                0x0000000000006e08      0x102 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x0000000000006e08                SysTick_Handler
  .text.chgame_fault
-                0x0000000000006e5e       0x3a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x0000000000006e5e                chgame_fault
+                0x0000000000006f0a       0x3a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x0000000000006f0a                chgame_fault
  .text.while1_handler
-                0x0000000000006e98        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x0000000000006e98                I2C1_ER_IRQHandler
-                0x0000000000006e98                TIM2_UP_IRQHandler
-                0x0000000000006e98                USBPD_IRQHandler
-                0x0000000000006e98                PVD_IRQHandler
-                0x0000000000006e98                Break_Point_Handler
-                0x0000000000006e98                TIM2_TRG_COM_IRQHandler
-                0x0000000000006e98                TIM2_CC_IRQHandler
-                0x0000000000006e98                SPI1_IRQHandler
-                0x0000000000006e98                AWU_IRQHandler
-                0x0000000000006e98                Ecall_M_Mode_Handler
-                0x0000000000006e98                DMA1_Channel4_IRQHandler
-                0x0000000000006e98                ADC1_IRQHandler
-                0x0000000000006e98                TIM2_BRK_IRQHandler
-                0x0000000000006e98                USART3_IRQHandler
-                0x0000000000006e98                DMA1_Channel7_IRQHandler
-                0x0000000000006e98                USBPDWakeUp_IRQHandler
-                0x0000000000006e98                I2C1_EV_IRQHandler
-                0x0000000000006e98                USART4_IRQHandler
-                0x0000000000006e98                DMA1_Channel6_IRQHandler
-                0x0000000000006e98                TIM3_IRQHandler
-                0x0000000000006e98                TIM1_TRG_COM_IRQHandler
-                0x0000000000006e98                DMA1_Channel1_IRQHandler
-                0x0000000000006e98                DMA1_Channel8_IRQHandler
-                0x0000000000006e98                PIOC_IRQHandler
-                0x0000000000006e98                DMA1_Channel5_IRQHandler
-                0x0000000000006e98                TIM1_UP_IRQHandler
-                0x0000000000006e98                WWDG_IRQHandler
-                0x0000000000006e98                Ecall_U_Mode_Handler
-                0x0000000000006e98                SW_Handler
-                0x0000000000006e98                TIM1_BRK_IRQHandler
-                0x0000000000006e98                OPA_IRQHandler
-                0x0000000000006e98                USART2_IRQHandler
-                0x0000000000006e98                DMA1_Channel2_IRQHandler
-                0x0000000000006e98                FLASH_IRQHandler
-                0x0000000000006e98                USBFSWakeUp_IRQHandler
-                0x0000000000006e98                USART1_IRQHandler
-                0x0000000000006e98                TIM1_CC_IRQHandler
+                0x0000000000006f44        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x0000000000006f44                I2C1_ER_IRQHandler
+                0x0000000000006f44                TIM2_UP_IRQHandler
+                0x0000000000006f44                USBPD_IRQHandler
+                0x0000000000006f44                PVD_IRQHandler
+                0x0000000000006f44                Break_Point_Handler
+                0x0000000000006f44                TIM2_TRG_COM_IRQHandler
+                0x0000000000006f44                TIM2_CC_IRQHandler
+                0x0000000000006f44                SPI1_IRQHandler
+                0x0000000000006f44                AWU_IRQHandler
+                0x0000000000006f44                Ecall_M_Mode_Handler
+                0x0000000000006f44                DMA1_Channel4_IRQHandler
+                0x0000000000006f44                ADC1_IRQHandler
+                0x0000000000006f44                TIM2_BRK_IRQHandler
+                0x0000000000006f44                USART3_IRQHandler
+                0x0000000000006f44                DMA1_Channel7_IRQHandler
+                0x0000000000006f44                USBPDWakeUp_IRQHandler
+                0x0000000000006f44                I2C1_EV_IRQHandler
+                0x0000000000006f44                USART4_IRQHandler
+                0x0000000000006f44                DMA1_Channel6_IRQHandler
+                0x0000000000006f44                TIM3_IRQHandler
+                0x0000000000006f44                TIM1_TRG_COM_IRQHandler
+                0x0000000000006f44                DMA1_Channel1_IRQHandler
+                0x0000000000006f44                DMA1_Channel8_IRQHandler
+                0x0000000000006f44                PIOC_IRQHandler
+                0x0000000000006f44                DMA1_Channel5_IRQHandler
+                0x0000000000006f44                TIM1_UP_IRQHandler
+                0x0000000000006f44                WWDG_IRQHandler
+                0x0000000000006f44                Ecall_U_Mode_Handler
+                0x0000000000006f44                SW_Handler
+                0x0000000000006f44                TIM1_BRK_IRQHandler
+                0x0000000000006f44                OPA_IRQHandler
+                0x0000000000006f44                USART2_IRQHandler
+                0x0000000000006f44                DMA1_Channel2_IRQHandler
+                0x0000000000006f44                FLASH_IRQHandler
+                0x0000000000006f44                USBFSWakeUp_IRQHandler
+                0x0000000000006f44                USART1_IRQHandler
+                0x0000000000006f44                TIM1_CC_IRQHandler
  .text.HardFault_Handler
-                0x0000000000006e9c        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x0000000000006e9c                HardFault_Handler
+                0x0000000000006f48        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x0000000000006f48                HardFault_Handler
  .text.NMI_Handler
-                0x0000000000006ea4        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x0000000000006ea4                NMI_Handler
+                0x0000000000006f50        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x0000000000006f50                NMI_Handler
  .text.DMA1_Channel3_IRQHandler
-                0x0000000000006ea8      0x132 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x0000000000006ea8                DMA1_Channel3_IRQHandler
+                0x0000000000006f54      0x132 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x0000000000006f54                DMA1_Channel3_IRQHandler
  .text.handle_reset
-                0x0000000000006fda       0x9a /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
-                0x0000000000006fda                handle_reset
+                0x0000000000007086       0x9a /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
+                0x0000000000007086                handle_reset
  .text.__libc_init_array
-                0x0000000000007074       0x6e /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-init.o)
-                0x0000000000007074                __libc_init_array
- .text.memcpy   0x00000000000070e2       0xb2 /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-memcpy.o)
-                0x00000000000070e2                memcpy
- .text.memcmp   0x0000000000007194       0x24 /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-memcmp.o)
-                0x0000000000007194                memcmp
+                0x0000000000007120       0x6e /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-init.o)
+                0x0000000000007120                __libc_init_array
+ .text.memcpy   0x000000000000718e       0xb2 /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-memcpy.o)
+                0x000000000000718e                memcpy
+ .text.memcmp   0x0000000000007240       0x24 /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-memcmp.o)
+                0x0000000000007240                memcmp
  *(.rodata)
  *(.rodata*)
- *fill*         0x00000000000071b8        0x0 
+ *fill*         0x0000000000007264        0x0 
  .rodata.USBFS_IRQHandler
-                0x00000000000071b8       0x3c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata.main   0x00000000000071f4       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000007264       0x3c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata.main   0x00000000000072a0       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZL12SpotlightOff
-                0x0000000000007214       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000072c0       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZL13gpio_irq_conf
-                0x0000000000007224       0xd0 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000072d0       0xd0 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZL4Drop
-                0x00000000000072f4        0xe /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000007302        0x2 
+                0x00000000000073a0        0xe /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000073ae        0x2 
  .rodata._ZN2fxL3SINE
-                0x0000000000007304       0x41 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000007345        0x3 
+                0x00000000000073b0       0x41 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000073f1        0x3 
  .rodata._ZN3palL7RAINBOWE
-                0x0000000000007348       0x18 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000073f4       0x18 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images10Arrow_DownE
-                0x0000000000007360        0xb /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000736b        0x1 
+                0x000000000000740c        0xb /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000007417        0x1 
+ .rodata._ZN6Images10Arrow_LeftE
+                0x0000000000007418       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images10BackgroundE
-                0x000000000000736c      0x65f /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000079cb        0x1 
+                0x0000000000007428      0x65f /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000007a87        0x1 
  .rodata._ZN6Images10Hand_SmallE
-                0x00000000000079cc       0x79 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000007a45        0x3 
+                0x0000000000007a88       0x79 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000007b01        0x3 
  .rodata._ZN6Images10Menu_ResetE
-                0x0000000000007a48       0x76 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000007abe        0x2 
+                0x0000000000007b04       0x76 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000007b7a        0x2 
  .rodata._ZN6Images10Top5ScoresE
-                0x0000000000007ac0       0xc9 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000007b89        0x3 
+                0x0000000000007b7c       0xc9 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000007c45        0x3 
+ .rodata._ZN6Images11Arrow_RightE
+                0x0000000000007c48        0xc /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images11Splash_PPOTE
-                0x0000000000007b8c      0x27d /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000007e09        0x3 
+                0x0000000000007c54      0x27d /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000007ed1        0x3 
  .rodata._ZN6Images12Menu_NewGameE
-                0x0000000000007e0c       0xae /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000007eba        0x2 
+                0x0000000000007ed4       0xae /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000007f82        0x2 
  .rodata._ZN6Images12Splash_ArrowE
-                0x0000000000007ebc       0x18 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000007f84       0x18 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images12Tile_Easy_OnE
-                0x0000000000007ed4       0x49 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000007f1d        0x3 
+                0x0000000000007f9c       0x49 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000007fe5        0x3 
  .rodata._ZN6Images12Tile_Hard_OnE
-                0x0000000000007f20       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000007fe8       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images13Arrow_Up_DarkE
-                0x0000000000007f40        0xb /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000007f4b        0x1 
+                0x0000000000008008        0xb /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000008013        0x1 
  .rodata._ZN6Images13EnterInitialsE
-                0x0000000000007f4c      0x165 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000080b1        0x3 
+                0x0000000000008014      0x165 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000008179        0x3 
  .rodata._ZN6Images13Menu_MainMenuE
-                0x00000000000080b4       0xca /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000817e        0x2 
+                0x000000000000817c       0xca /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000008246        0x2 
  .rodata._ZN6Images13Tile_Easy_OffE
-                0x0000000000008180       0x42 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000081c2        0x2 
+                0x0000000000008248       0x42 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000828a        0x2 
  .rodata._ZN6Images13Tile_Hard_OffE
-                0x00000000000081c4       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000081de        0x2 
+                0x000000000000828c       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000082a6        0x2 
  .rodata._ZN6Images14LevelText_EasyE
-                0x00000000000081e0       0xc1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000082a1        0x3 
+                0x00000000000082a8       0xc1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000008369        0x3 
  .rodata._ZN6Images14LevelText_HardE
-                0x00000000000082a4       0xd5 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000008379        0x3 
+                0x000000000000836c       0xd5 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000008441        0x3 
  .rodata._ZN6Images14Splash_SpindleE
-                0x000000000000837c       0x14 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000008444       0x14 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images14Tile_Normal_OnE
-                0x0000000000008390       0x30 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000008458       0x30 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images15Arrow_Down_DarkE
-                0x00000000000083c0        0xb /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000083cb        0x1 
+                0x0000000000008488        0xb /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000008493        0x1 
+ .rodata._ZN6Images15Arrow_Left_DarkE
+                0x0000000000008494       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images15CongratulationsE
-                0x00000000000083cc      0x2c0 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000084a4      0x2c0 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images15Tile_Normal_OffE
-                0x000000000000868c       0x26 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000086b2        0x2 
+                0x0000000000008764       0x26 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000878a        0x2 
+ .rodata._ZN6Images16Arrow_Right_DarkE
+                0x000000000000878c        0xc /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images16HighScore_MarkerE
-                0x00000000000086b4       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000008798       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images16LevelText_NormalE
-                0x00000000000086c4      0x124 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000087a8      0x124 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images16LevelText_ScoresE
+                0x00000000000088cc      0x110 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images4FontE
-                0x00000000000087e8       0x9c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000000089dc       0x9c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images4HandE
-                0x0000000000008884       0xd2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000008956        0x2 
+                0x0000000000008a78       0xd2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000008b4a        0x2 
  .rodata._ZN6Images4MenuE
-                0x0000000000008958      0x3b1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000008d09        0x3 
+                0x0000000000008b4c      0x3b1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000008efd        0x3 
  .rodata._ZN6Images5TitleE
-                0x0000000000008d0c      0x6c2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000093ce        0x2 
- .rodata._ZN6Images7Font_00E
-                0x00000000000093d0        0xe /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000093de        0x2 
- .rodata._ZN6Images7Font_01E
-                0x00000000000093e0       0x22 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009402        0x2 
- .rodata._ZN6Images7Font_02E
-                0x0000000000009404       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata._ZN6Images7Font_03E
-                0x0000000000009424       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000943e        0x2 
- .rodata._ZN6Images7Font_04E
-                0x0000000000009440       0x21 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009461        0x3 
- .rodata._ZN6Images7Font_05E
-                0x0000000000009464       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000947e        0x2 
- .rodata._ZN6Images7Font_06E
-                0x0000000000009480       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000949a        0x2 
- .rodata._ZN6Images7Font_07E
-                0x000000000000949c       0x1e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000094ba        0x2 
- .rodata._ZN6Images7Font_08E
-                0x00000000000094bc       0x24 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata._ZN6Images7Font_09E
-                0x00000000000094e0       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000094fa        0x2 
- .rodata._ZN6Images7Font_10E
-                0x00000000000094fc       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata._ZN6Images7Font_11E
-                0x0000000000009518       0x23 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000953b        0x1 
- .rodata._ZN6Images7Font_12E
-                0x000000000000953c       0x18 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata._ZN6Images7Font_13E
-                0x0000000000009554       0x21 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009575        0x3 
- .rodata._ZN6Images7Font_14E
-                0x0000000000009578       0x25 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000959d        0x3 
- .rodata._ZN6Images7Font_15E
-                0x00000000000095a0       0x22 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000008f00      0x6c2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000000095c2        0x2 
+ .rodata._ZN6Images7Font_00E
+                0x00000000000095c4        0xe /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000095d2        0x2 
+ .rodata._ZN6Images7Font_01E
+                0x00000000000095d4       0x22 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000095f6        0x2 
+ .rodata._ZN6Images7Font_02E
+                0x00000000000095f8       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images7Font_03E
+                0x0000000000009618       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000009632        0x2 
+ .rodata._ZN6Images7Font_04E
+                0x0000000000009634       0x21 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000009655        0x3 
+ .rodata._ZN6Images7Font_05E
+                0x0000000000009658       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000009672        0x2 
+ .rodata._ZN6Images7Font_06E
+                0x0000000000009674       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000968e        0x2 
+ .rodata._ZN6Images7Font_07E
+                0x0000000000009690       0x1e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000096ae        0x2 
+ .rodata._ZN6Images7Font_08E
+                0x00000000000096b0       0x24 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images7Font_09E
+                0x00000000000096d4       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000096ee        0x2 
+ .rodata._ZN6Images7Font_10E
+                0x00000000000096f0       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images7Font_11E
+                0x000000000000970c       0x23 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000972f        0x1 
+ .rodata._ZN6Images7Font_12E
+                0x0000000000009730       0x18 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images7Font_13E
+                0x0000000000009748       0x21 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000009769        0x3 
+ .rodata._ZN6Images7Font_14E
+                0x000000000000976c       0x25 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000009791        0x3 
+ .rodata._ZN6Images7Font_15E
+                0x0000000000009794       0x22 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000097b6        0x2 
  .rodata._ZN6Images7Font_16E
-                0x00000000000095c4       0x1e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000095e2        0x2 
+                0x00000000000097b8       0x1e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000097d6        0x2 
  .rodata._ZN6Images7Font_17E
-                0x00000000000095e4       0x26 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000960a        0x2 
+                0x00000000000097d8       0x26 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000097fe        0x2 
  .rodata._ZN6Images7Font_18E
-                0x000000000000960c       0x23 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000962f        0x1 
- .rodata._ZN6Images7Font_19E
-                0x0000000000009630       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata._ZN6Images7Font_20E
-                0x000000000000964c       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009666        0x2 
- .rodata._ZN6Images7Font_21E
-                0x0000000000009668       0x24 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata._ZN6Images7Font_22E
-                0x000000000000968c       0x24 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata._ZN6Images7Font_23E
-                0x00000000000096b0       0x21 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000096d1        0x3 
- .rodata._ZN6Images7Font_24E
-                0x00000000000096d4       0x24 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata._ZN6Images7Font_25E
-                0x00000000000096f8       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata._ZN6Images7Font_26E
-                0x0000000000009718       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata._ZN6Images7Font_27E
-                0x0000000000009734       0x22 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009756        0x2 
- .rodata._ZN6Images7Font_28E
-                0x0000000000009758       0x19 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009771        0x3 
- .rodata._ZN6Images7Font_29E
-                0x0000000000009774       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata._ZN6Images7Font_30E
-                0x0000000000009790       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .rodata._ZN6Images7Font_31E
-                0x00000000000097ac       0x1f /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000097cb        0x1 
- .rodata._ZN6Images7Font_32E
-                0x00000000000097cc       0x1b /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x00000000000097e7        0x1 
- .rodata._ZN6Images7Font_33E
-                0x00000000000097e8       0x1f /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009807        0x1 
- .rodata._ZN6Images7Font_34E
-                0x0000000000009808       0x1b /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000009800       0x23 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x0000000000009823        0x1 
+ .rodata._ZN6Images7Font_19E
+                0x0000000000009824       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images7Font_20E
+                0x0000000000009840       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000985a        0x2 
+ .rodata._ZN6Images7Font_21E
+                0x000000000000985c       0x24 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images7Font_22E
+                0x0000000000009880       0x24 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images7Font_23E
+                0x00000000000098a4       0x21 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000098c5        0x3 
+ .rodata._ZN6Images7Font_24E
+                0x00000000000098c8       0x24 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images7Font_25E
+                0x00000000000098ec       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images7Font_26E
+                0x000000000000990c       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images7Font_27E
+                0x0000000000009928       0x22 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000994a        0x2 
+ .rodata._ZN6Images7Font_28E
+                0x000000000000994c       0x19 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000009965        0x3 
+ .rodata._ZN6Images7Font_29E
+                0x0000000000009968       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images7Font_30E
+                0x0000000000009984       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .rodata._ZN6Images7Font_31E
+                0x00000000000099a0       0x1f /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000099bf        0x1 
+ .rodata._ZN6Images7Font_32E
+                0x00000000000099c0       0x1b /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000099db        0x1 
+ .rodata._ZN6Images7Font_33E
+                0x00000000000099dc       0x1f /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x00000000000099fb        0x1 
+ .rodata._ZN6Images7Font_34E
+                0x00000000000099fc       0x1b /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000009a17        0x1 
  .rodata._ZN6Images7Font_35E
-                0x0000000000009824       0x22 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009846        0x2 
+                0x0000000000009a18       0x22 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000009a3a        0x2 
  .rodata._ZN6Images7Font_36E
-                0x0000000000009848       0x1f /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009867        0x1 
+                0x0000000000009a3c       0x1f /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000009a5b        0x1 
  .rodata._ZN6Images7Font_37E
-                0x0000000000009868       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000009a5c       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6Images7Font_38E
-                0x0000000000009878        0xa /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009882        0x2 
+                0x0000000000009a6c        0xa /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000009a76        0x2 
  .rodata._ZN6Images8Arrow_UpE
-                0x0000000000009884        0xb /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000988f        0x1 
+                0x0000000000009a78        0xb /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000009a83        0x1 
  .rodata._ZN6Images9HighScoreE
-                0x0000000000009890      0x539 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009dc9        0x3 
+                0x0000000000009a84      0x539 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x0000000000009fbd        0x3 
  .rodata._ZN6Images9Menu_HintE
-                0x0000000000009dcc       0x7c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000000009fc0       0x7c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6ImagesL10LevelTextsE.lto_priv.82
-                0x0000000000009e48        0xc /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a03c       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6ImagesL12Menu_OptionsE
-                0x0000000000009e54       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a04c       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6ImagesL5HandsE
-                0x0000000000009e64        0xc /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a05c        0xc /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6ImagesL5TilesE
-                0x0000000000009e70       0x18 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a068       0x18 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6SoundsL11INTRO_NOTESE
-                0x0000000000009e88       0x56 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009ede        0x2 
+                0x000000000000a080       0x56 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000a0d6        0x2 
  .rodata._ZN6SoundsL7EFFECTSE
-                0x0000000000009ee0       0x28 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a0d8       0x28 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN6SoundsL9END_NOTESE
-                0x0000000000009f08        0xe /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009f16        0x2 
+                0x000000000000a100        0xe /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000a10e        0x2 
  .rodata._ZN7EffectsL4FadeE
-                0x0000000000009f18       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a110       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN8PalettesL4GameE
-                0x0000000000009f28       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a120       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZN8PalettesL6SplashE
-                0x0000000000009f48       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a140       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZTVN3wch6usbcdc13USBSerialCH32E
-                0x0000000000009f68       0x2c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a160       0x2c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZZL5beginhhE6defpal
-                0x0000000000009f94       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a18c       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZZL9panelInitvE2gn
-                0x0000000000009fb4       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a1ac       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZZL9panelInitvE2gp
-                0x0000000000009fc4       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a1bc       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata._ZZN13PlayGameState5burstE5PointE6Around
-                0x0000000000009fd4        0xa /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009fde        0x2 
+                0x000000000000a1cc        0xa /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000a1d6        0x2 
  .rodata._ZZN5audio3sfxEhhE4SEMI
-                0x0000000000009fe0       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000000009ffa        0x2 
+                0x000000000000a1d8       0x1a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000a1f2        0x2 
  .rodata._ZZN5audioL6noteHzEhE3TOP
-                0x0000000000009ffc       0x18 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a1f4       0x18 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .rodata.audio.EXPLOSION
-                0x000000000000a014        0x9 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000a01d        0x3 
+                0x000000000000a20c        0x9 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000a215        0x3 
  .rodata.audio.HINT
-                0x000000000000a020        0x9 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000a029        0x3 
+                0x000000000000a218        0x9 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000a221        0x3 
  .rodata.audio.LAMP
-                0x000000000000a02c        0x9 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000a035        0x3 
+                0x000000000000a224        0x9 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000a22d        0x3 
  .rodata.audio.POP
-                0x000000000000a038        0x9 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000a041        0x3 
+                0x000000000000a230        0x9 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000a239        0x3 
  .rodata.audio.SWITCH
-                0x000000000000a044        0x6 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000a04a        0x2 
+                0x000000000000a23c        0x6 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000a242        0x2 
  .rodata.main.str1.4
-                0x000000000000a04c       0x16 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000a062        0x2 
+                0x000000000000a244       0x16 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000a25a        0x2 
  .rodata.uint32_to_hex_string.str1.4
-                0x000000000000a064       0x14 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a25c       0x14 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
                                          0x11 (size before relaxing)
  .rodata.wch_usbcdc_CfgDescr
-                0x000000000000a078       0x4b /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x000000000000a0c3        0x1 
+                0x000000000000a270       0x4b /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ *fill*         0x000000000000a2bb        0x1 
  .rodata.wch_usbcdc_DevDescr
-                0x000000000000a0c4       0x12 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000000000a2bc       0x12 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *(.gnu.linkonce.t.*)
-                0x000000000000a0d8                . = ALIGN (0x4)
- *fill*         0x000000000000a0d6        0x2 
+                0x000000000000a2d0                . = ALIGN (0x4)
+ *fill*         0x000000000000a2ce        0x2 
 
-.rela.dyn       0x000000000000a0d8        0x0
- .rela.init     0x000000000000a0d8        0x0 /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
+.rela.dyn       0x000000000000a2d0        0x0
+ .rela.init     0x000000000000a2d0        0x0 /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
  .rela.text.handle_reset
-                0x000000000000a0d8        0x0 /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
+                0x000000000000a2d0        0x0 /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
  .rela.text.__libc_init_array
-                0x000000000000a0d8        0x0 /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
+                0x000000000000a2d0        0x0 /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
  .rela.text.startup.main
-                0x000000000000a0d8        0x0 /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
+                0x000000000000a2d0        0x0 /Users/simonholmes/projects/LightsOut_CH/build/rev0/obj/core.a(startup_ch32yyxx.S.o)
 
-.fini           0x000000000000a0d8        0x0
+.fini           0x000000000000a2d0        0x0
  *(SORT_NONE(.fini))
-                0x000000000000a0d8                . = ALIGN (0x4)
-                0x000000000000a0d8                PROVIDE (_etext = .)
+                0x000000000000a2d0                . = ALIGN (0x4)
+                0x000000000000a2d0                PROVIDE (_etext = .)
 
-.preinit_array  0x000000000000a0d8        0x0
-                0x000000000000a0d8                PROVIDE (__preinit_array_start = .)
+.preinit_array  0x000000000000a2d0        0x0
+                0x000000000000a2d0                PROVIDE (__preinit_array_start = .)
  *(.preinit_array)
-                0x000000000000a0d8                PROVIDE (__preinit_array_end = .)
+                0x000000000000a2d0                PROVIDE (__preinit_array_end = .)
 
-.init_array     0x000000000000a0d8        0x4
-                0x000000000000a0d8                PROVIDE (__init_array_start = .)
+.init_array     0x000000000000a2d0        0x4
+                0x000000000000a2d0                PROVIDE (__init_array_start = .)
  *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
  *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
- .init_array    0x000000000000a0d8        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
-                0x000000000000a0dc                PROVIDE (__init_array_end = .)
+ .init_array    0x000000000000a2d0        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+                0x000000000000a2d4                PROVIDE (__init_array_end = .)
 
-.fini_array     0x000000000000a0dc        0x0
+.fini_array     0x000000000000a2d4        0x0
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
  *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
@@ -1451,116 +1461,115 @@ END GROUP
 
 .boot_magic     0x0000000020000000       0x10
  *(.boot_magic)
- .boot_magic    0x0000000020000000       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+ .boot_magic    0x0000000020000000       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
 
-.dalign         0x0000000020000010        0x0 load address 0x000000000000a0dc
+.dalign         0x0000000020000010        0x0 load address 0x000000000000a2d4
                 0x0000000020000010                . = ALIGN (0x4)
                 0x0000000020000010                PROVIDE (_data_vma = .)
 
-.dlalign        0x000000000000a0dc        0x0
-                0x000000000000a0dc                . = ALIGN (0x4)
-                0x000000000000a0dc                PROVIDE (_data_lma = .)
+.dlalign        0x000000000000a2d4        0x0
+                0x000000000000a2d4                . = ALIGN (0x4)
+                0x000000000000a2d4                PROVIDE (_data_lma = .)
 
-.data           0x0000000020000010      0x6c8 load address 0x000000000000a0dc
+.data           0x0000000020000010      0x6c8 load address 0x000000000000a2d4
  *(.gnu.linkonce.r.*)
  .gnu.linkonce.r.chg.sprite4
-                0x0000000020000010      0x112 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000010      0x112 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .gnu.linkonce.r.chgfx.clearall
-                0x0000000020000122       0x36 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000122       0x36 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .gnu.linkonce.r.chgfx.shiftrow
-                0x0000000020000158       0xba /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000158       0xba /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .gnu.linkonce.r.chgfx.hline
-                0x0000000020000212       0xe6 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000212       0xe6 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .gnu.linkonce.r.chgfx.span
-                0x00000000200002f8       0x9c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200002f8       0x9c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .gnu.linkonce.r.chgfx.pixel
-                0x0000000020000394       0x50 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000394       0x50 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .gnu.linkonce.r.chgfx.convspan
-                0x00000000200003e4       0x8a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200003e4       0x8a /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .gnu.linkonce.r.chgfx.convjob
-                0x000000002000046e       0x6e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000002000046e       0x6e /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .gnu.linkonce.r.chg.save
-                0x00000000200004dc       0xee /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200004dc       0xee /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *(.data .data.*)
  *fill*         0x00000000200005ca        0x2 
- .data.chgame   0x00000000200005cc       0x28 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+ .data.chgame   0x00000000200005cc       0x28 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .data.wch_usbcdc_InterfDescr
-                0x00000000200005f4       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200005f4       0x1c /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .data.wch_usbcdc_ManufDescr
-                0x0000000020000610        0xe /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000610        0xe /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x000000002000061e        0x2 
  .data.wch_usbcdc_ProdDescr
-                0x0000000020000620        0xe /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000620        0xe /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x000000002000062e        0x2 
  .data.wch_usbcdc_SerDescr
-                0x0000000020000630       0x36 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000630       0x36 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *(.gnu.linkonce.d.*)
                 0x0000000020000668                . = ALIGN (0x8)
  *fill*         0x0000000020000666        0x2 
                 0x0000000020000e68                PROVIDE (__global_pointer$ = (. + 0x800))
  *(.sdata .sdata.*)
  .sdata.CDC_lineCoding
-                0x0000000020000668        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000668        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sdata.CFGHR_tmpB
-                0x0000000020000670        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000670        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sdata.CFGHR_tmpC
-                0x0000000020000674        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000674        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sdata._ZL7s_dirty
-                0x0000000020000678        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000678        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x0000000020000679        0x3 
  .sdata._ZN2fxL4seedE
-                0x000000002000067c        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000002000067c        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sdata._ZN3palL5dirtyE
-                0x0000000020000680        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000680        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sdata._ZN3palL7cyclingE
-                0x0000000020000681        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000681        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x0000000020000682        0x2 
  .sdata._ZN5Utils4seedE
-                0x0000000020000684        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000684        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sdata._ZN5audioL10scoreLoopsE
-                0x0000000020000688        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000688        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x0000000020000689        0x1 
  .sdata._ZN5audioL7fxPitchE
-                0x000000002000068a        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000002000068a        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sdata.gfx__clip
-                0x000000002000068c        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000002000068c        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *(.sdata2.*)
  .sdata2._ZN6LayoutL11TitleArrowXE
-                0x0000000020000694        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- *fill*         0x0000000020000697        0x1 
+                0x0000000020000694        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sdata2._ZN6LayoutL5HandXE
-                0x0000000020000698        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000698        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x000000002000069b        0x1 
  .sdata2._ZN6LayoutL5HandYE
-                0x000000002000069c        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000002000069c        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x000000002000069f        0x1 
  .sdata2._ZN6LayoutL6BoardXE
-                0x00000000200006a0        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006a0        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200006a3        0x1 
  .sdata2._ZN6LayoutL6BoardYE
-                0x00000000200006a4        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006a4        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200006a7        0x1 
  .sdata2._ZN6LayoutL8CellSizeE
-                0x00000000200006a8        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006a8        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200006ab        0x1 
  .sdata2._ZN6SoundsL3ENDE
-                0x00000000200006ac        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006ac        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sdata2._ZN6SoundsL5INTROE
-                0x00000000200006b4        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006b4        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sdata2._ZN7EffectsL6BrightE
-                0x00000000200006bc        0x5 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006bc        0x5 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200006c1        0x3 
  .sdata2._ZN9ConstantsL4SizeE
-                0x00000000200006c4        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006c4        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200006c7        0x1 
  .sdata2._ZN9ConstantsL9InitMovesE
-                0x00000000200006c8        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006c8        0x3 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200006cb        0x1 
  .sdata2._ZZN5Sound11lightSwitchEhhE5Scale
-                0x00000000200006cc        0x6 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006cc        0x6 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200006d2        0x2 
  .sdata2.wch_usbcdc_LangDescr
-                0x00000000200006d4        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006d4        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *(.gnu.linkonce.s.*)
                 0x00000000200006d8                . = ALIGN (0x8)
  *(.srodata.cst16)
@@ -1571,137 +1580,137 @@ END GROUP
                 0x00000000200006d8                . = ALIGN (0x4)
                 0x00000000200006d8                PROVIDE (_edata = .)
 
-.bss            0x00000000200006d8     0x3394 load address 0x000000000000a7a4
+.bss            0x00000000200006d8     0x3394 load address 0x000000000000a99c
                 0x00000000200006d8                . = ALIGN (0x4)
                 0x00000000200006d8                PROVIDE (_sbss = .)
  *(.sbss*)
  .sbss.CDC_bootRequest
-                0x00000000200006d8        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006d8        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss.CDC_controlLineState
-                0x00000000200006d9        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006d9        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss.CDC_readByteCount
-                0x00000000200006da        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006da        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss.CDC_readPointer
-                0x00000000200006db        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006db        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss.CDC_writeBusyFlag
-                0x00000000200006dc        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006dc        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss.CDC_writePointer
-                0x00000000200006dd        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006dd        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss.USB_Addr
-                0x00000000200006de        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006de        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss.USB_Config
-                0x00000000200006df        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006df        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss.USB_ENUM_OK
-                0x00000000200006e0        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006e0        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200006e1        0x1 
  .sbss.USB_SetupLen
-                0x00000000200006e2        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006e2        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss.USB_SetupReq
-                0x00000000200006e4        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006e4        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss.USB_SetupTyp
-                0x00000000200006e5        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006e5        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200006e6        0x2 
  .sbss.USB_pDescr
-                0x00000000200006e8        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006e8        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZL10s_readyLen
-                0x00000000200006ec        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006ec        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZL6s_mode
-                0x00000000200006f0        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006f0        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZL7s_ready
-                0x00000000200006f1        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006f1        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200006f2        0x2 
  .sbss._ZL8s_dmaCfg
-                0x00000000200006f4        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006f4        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZL9s_sending
-                0x00000000200006f8        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006f8        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN10GameCookie5dirtyE
-                0x00000000200006f9        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006f9        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN2fxL6shakeTE
-                0x00000000200006fa        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006fa        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN2fxL8shakeAmpE
-                0x00000000200006fb        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006fb        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN3palL11flashFramesE
-                0x00000000200006fc        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200006fc        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200006fd        0x3 
  .sbss._ZN3palL5ticksE
-                0x0000000020000700        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000700        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN4saveL6brokenE
-                0x0000000020000704        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000704        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x0000000020000705        0x1 
  .sbss._ZN4saveL7lastSeqE
-                0x0000000020000706        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000706        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL10ledPatternE
-                0x0000000020000708        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000708        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL3fxIE
-                0x0000000020000709        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000709        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL3fxNE
-                0x000000002000070a        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000002000070a        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x000000002000070b        0x1 
  .sbss._ZN5audioL3fxTE
-                0x000000002000070c        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000002000070c        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x000000002000070e        0x2 
  .sbss._ZN5audioL3melE
-                0x0000000020000710        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000710        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL4ledTE
-                0x0000000020000714        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000714        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL4melIE
-                0x0000000020000716        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000716        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x0000000020000717        0x1 
  .sbss._ZN5audioL4melTE
-                0x0000000020000718        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000718        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL4softE
-                0x000000002000071a        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000002000071a        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL5glideE
-                0x000000002000071b        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000002000071b        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL5notesE
-                0x000000002000071c        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000002000071c        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL5tableE
-                0x0000000020000720        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000720        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL6fxPrioE
-                0x0000000020000724        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000724        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x0000000020000725        0x1 
  .sbss._ZN5audioL6lastHzE
-                0x0000000020000726        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000726        0x2 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL6playerE
-                0x0000000020000728        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000728        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL7fxStepsE
-                0x000000002000072c        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x000000002000072c        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL7runningE
-                0x0000000020000730        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000730        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .sbss._ZN5audioL7startedE
-                0x0000000020000731        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000731        0x1 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x0000000020000732        0x2 
  .sbss._ZN5audioL8scorePosE
-                0x0000000020000734        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .sbss.msTick   0x0000000020000738        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000734        0x4 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .sbss.msTick   0x0000000020000738        0x8 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *(.gnu.linkonce.sb.*)
  *(.bss*)
  .bss._ZL5s_job
-                0x0000000020000740       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000740       0x10 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .bss._ZL5s_lut
-                0x0000000020000750      0x400 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000750      0x400 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .bss._ZL7s_chunk
-                0x0000000020000b50      0x400 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000b50      0x400 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .bss._ZN3palL6stagedE
-                0x0000000020000f50       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000f50       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .bss._ZN3wch6usbcdc9USBSerialE
-                0x0000000020000f70       0x14 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000f70       0x14 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .bss._ZN6SolverL4rowsE
-                0x0000000020000f84      0x3cc /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020000f84      0x3cc /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .bss._ZN7EffectsL9particlesE
-                0x0000000020001350      0x4b0 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .bss.cookie    0x0000000020001800       0x50 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .bss.game      0x0000000020001850      0x164 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .bss.gfx_fb    0x00000000200019b4     0x2000 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
- .bss.gfx_pal   0x00000000200039b4       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x0000000020001350      0x4b0 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .bss.cookie    0x0000000020001800       0x50 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .bss.game      0x0000000020001850      0x164 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .bss.gfx_fb    0x00000000200019b4     0x2000 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
+ .bss.gfx_pal   0x00000000200039b4       0x20 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .bss.wch_usbcdc_EP0_buffer
-                0x00000000200039d4        0xa /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200039d4        0xa /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200039de        0x2 
  .bss.wch_usbcdc_EP1_buffer
-                0x00000000200039e0        0xa /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200039e0        0xa /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *fill*         0x00000000200039ea        0x2 
  .bss.wch_usbcdc_EP2_buffer
-                0x00000000200039ec       0x80 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+                0x00000000200039ec       0x80 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  *(.gnu.linkonce.b.*)
  *(COMMON*)
                 0x0000000020003a6c                . = ALIGN (0x4)
@@ -1720,7 +1729,7 @@ END GROUP
 OUTPUT(/Users/simonholmes/projects/LightsOut_CH/build/rev0/LightsOut_CH.elf elf32-littleriscv)
 
 .comment        0x0000000000000000       0x32
- .comment       0x0000000000000000       0x33 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//ccQjegqT.ltrans0.ltrans.o
+ .comment       0x0000000000000000       0x33 /var/folders/k7/r7tkw3n15ql14qt3pwvjrvmm0000gn/T//cczi5vdr.ltrans0.ltrans.o
  .comment       0x0000000000000000       0x32 /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-init.o)
                                          0x33 (size before relaxing)
  .comment       0x0000000000000032       0x33 /Users/simonholmes/Library/Arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-memcpy.o)

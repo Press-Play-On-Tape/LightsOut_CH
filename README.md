@@ -6,13 +6,13 @@ This is Press Play On Tape's Lights Out for the Pokitto, ported to CHGame. The P
 
 ## Controls
 
-| Button | Title | Puzzle | Menu | Entering initials |
-|---|---|---|---|---|
-| D-pad | Up / down: the level | Move the hand | Up / down: choose | Up / down: the letter. Left / right: which one |
-| A | Play | Press the light | Choose | Done, once all three are in |
-| B | High scores | | Back to the puzzle | |
-| START or SELECT | | Open the menu | Back to the puzzle | |
-| START, held 3 s | Back to the CHGame menu | Same | Same | Same |
+| Button | Title | Puzzle | Menu | Entering initials | High scores |
+|---|---|---|---|---|---|
+| D-pad | Up / down: easy, normal, hard or scores | Move the hand | Up / down: choose | Up / down: the letter. Left / right: which one | Left / right: easy, normal or hard |
+| A | Play, or show the scores | Press the light | Choose | Done, once all three are in | Back to the title |
+| B | The high scores for that level | | Back to the puzzle | | Back to the title |
+| START or SELECT | | Open the menu | Back to the puzzle | | |
+| START, held 3 s | Back to the CHGame menu | Same | Same | Same | Same |
 
 Pressing the light you have just pressed takes the move back. The lights a press would change have one flashing outline round them all, blue: `Outline` in [src/utils/Palettes.h](src/utils/Palettes.h).
 

@@ -203,11 +203,28 @@ int main(int argc, char **argv) {
     expect(most - least >= 4, "no dust in the beam");
     press(UP_BUTTON); expect(cookie->level == 0, "up from easy");
     press(DOWN_BUTTON); shot("03_Title_Normal");
-    press(DOWN_BUTTON); press(DOWN_BUTTON); expect(cookie->level == 2, "down to hard");
+    press(DOWN_BUTTON); expect(cookie->level == 2, "down to hard");
     shot("04_Title_Hard");
     press(B_BUTTON); wait(1); expect(state() == GameStateType::HighScore, "B did not show the high scores");
     shot("05_HighScore");
-    press(A_BUTTON); wait(1); expect(state() == GameStateType::TitleScreen, "A did not leave the high scores");
+    {   // Left and right: hard, normal, easy and back, stopping at each end.
+        auto screen = [] { return std::vector<uint8_t>(std::begin(gfx_fb), std::end(gfx_fb)); };
+        auto hard = screen();
+        press(RIGHT_BUTTON); expect(screen() == hard, "right past hard");
+        press(LEFT_BUTTON); auto normal = screen(); shot("06_HighScore_Normal"); expect(normal != hard, "left did not show normal");
+        press(LEFT_BUTTON); auto easy = screen(); shot("06_HighScore_Easy"); expect(easy != normal && easy != hard, "left did not show easy");
+        press(LEFT_BUTTON); expect(screen() == easy, "left past easy");
+        press(RIGHT_BUTTON); expect(screen() == normal, "right did not show normal");
+        expect(cookie->level == 2, "looking at the scores changed the level");
+        press(A_BUTTON); wait(1); expect(state() == GameStateType::TitleScreen, "A did not leave the high scores");
+        // Scores, the last of the title's choices.
+        press(DOWN_BUTTON); press(DOWN_BUTTON); wait(40); shot("04b_Title_Scores");
+        expect(cookie->level == 2, "scores changed the level");
+        press(A_BUTTON); wait(1); expect(state() == GameStateType::HighScore, "A on scores did not show them");
+        expect(screen() == easy, "scores did not start at easy");
+        press(B_BUTTON); wait(1); expect(state() == GameStateType::TitleScreen, "B did not leave the high scores");
+        press(UP_BUTTON); expect(cookie->level == 2, "up from scores");
+    }
     press(UP_BUTTON); press(UP_BUTTON);
 
     const uint8_t sizes[3] = { 5, 7, 9 };
