@@ -7,6 +7,7 @@
 // off the screen.
 #include <stdio.h>
 #include <stdlib.h>
+#include <algorithm>
 #include <string>
 #include <set>
 #include <vector>
@@ -24,6 +25,7 @@ uint8_t gfx_fb[GFX_FB_STRIDE * GFX_H];
 int audio::sfxCount[16] = {}, audio::melodies = 0;
 int save::stores = 0; uint8_t save::data[save::MAX_DATA]; bool save::have = false;
 const uint16_t *pal::current = nullptr;
+int fx::shakes = 0;
 
 static Game *game;
 static GameCookie *cookie;
@@ -35,7 +37,10 @@ static void expect(bool ok, const char *what) { if (!ok) fail(what); }
 
 static int clipX0 = 0, clipY0 = 0, clipX1 = GFX_W, clipY1 = GFX_H;
 static long offScreen = 0;
-void gfx_setClip(int x, int y, int w, int h) { clipX0 = x; clipY0 = y; clipX1 = x + w; clipY1 = y + h; }
+void gfx_setClip(int x, int y, int w, int h) {     // kept to the screen, as the library's is
+    clipX0 = x < 0 ? 0 : x; clipY0 = y < 0 ? 0 : y;
+    clipX1 = x + w > GFX_W ? GFX_W : x + w; clipY1 = y + h > GFX_H ? GFX_H : y + h;
+}
 void gfx_resetClip() { gfx_setClip(0, 0, GFX_W, GFX_H); }
 
 void gfx_pixel(int x, int y, uint8_t c) {
@@ -47,6 +52,11 @@ void gfx_pixel(int x, int y, uint8_t c) {
     b = (x & 1) ? (b & 0x0F) | (c << 4) : (b & 0xF0) | c;
 }
 static uint8_t px(int x, int y) { uint8_t b = gfx_fb[y * GFX_FB_STRIDE + x / 2]; return (x & 1) ? b >> 4 : b & 15; }
+uint8_t gfx_getPixel(int x, int y) { return px(x, y); }
+void gfx_line(int x0, int y0, int x1, int y1, uint8_t c) {
+    int n = std::max(abs(x1 - x0), abs(y1 - y0));
+    for (int i = 0; i <= n; i++) gfx_pixel(n ? x0 + (x1 - x0) * i / n : x0, n ? y0 + (y1 - y0) * i / n : y0, c);
+}
 void gfx_clear(uint8_t c) { for (int y = 0; y < GFX_H; y++) for (int x = 0; x < GFX_W; x++) gfx_pixel(x, y, c); }
 void gfx_fillRect(int x, int y, int w, int h, uint8_t c) { for (int j = 0; j < h; j++) for (int i = 0; i < w; i++) gfx_pixel(x + i, y + j, c); }
 void gfx_hline(int x, int y, int w, uint8_t c) { gfx_fillRect(x, y, w, 1, c); }
@@ -144,6 +154,8 @@ static std::vector<int> solution(int n) {
 static int solve(int n) {
     auto cells = solution(n);
     expect(!cells.empty() && !play().isComplete(), "a puzzle already solved");
+    // Not first the light just pressed: that would take its move back.
+    if (play().getMoves() > 0 && cells.size() > 1 && cells[0] == play().getCursor().Y * n + play().getCursor().X) std::swap(cells.front(), cells.back());
     int before = play().getMoves();
     for (int c : cells) { moveTo(c % n, c / n); expect(!play().isComplete(), "solved too soon"); press(A_BUTTON); }
     expect(play().isComplete(), "the solution did not solve it");
@@ -176,7 +188,19 @@ int main(int argc, char **argv) {
     for (int i = 0; i < 48; i++) frame(0);
     press(A_BUTTON); wait(1);
     expect(state() == GameStateType::TitleScreen && !memcmp(pal::current, Palettes::Game, sizeof Palettes::Game), "A did not leave the splash");
+    shot("02_Title_Dark"); wait(40);
     shot("02_Title");
+    while (!(audio::sfxCount[3] == 1)) fail("the spotlight made no sound");
+    int beam = 0, least = 1 << 20, most = 0;            // dust hides a little of the beam, more or less of it
+    for (int i = 0; i < 300; i++) {                     // through a flicker
+        frame(0);
+        beam = 0; for (uint8_t b : gfx_fb) beam += ((b & 15) == Colour::Beam) + ((b >> 4) == Colour::Beam);
+        if (beam == 0) continue;                        // the spotlight is off
+        if (beam < least) least = beam;
+        if (beam > most) most = beam;
+    }
+    printf("  dust: up to %d motes more at one time than another\n", most - least);
+    expect(most - least >= 4, "no dust in the beam");
     press(UP_BUTTON); expect(cookie->level == 0, "up from easy");
     press(DOWN_BUTTON); shot("03_Title_Normal");
     press(DOWN_BUTTON); press(DOWN_BUTTON); expect(cookie->level == 2, "down to hard");
@@ -196,7 +220,24 @@ int main(int argc, char **argv) {
         printf("%s, %d x %d:\n", names[level], n, n);
         press(A_BUTTON); wait(1);
         expect(state() == GameStateType::PlayGame, "A did not start a game");
+        wait(4); shot("1" + std::to_string(level) + "_Play_" + s + "_Appearing"); wait(30);
         shot("1" + std::to_string(level) + "_Play_" + s);
+        moveTo(2, 2);
+        expect(play().isOutlineOn(), "the outlines did not show when the hand moved");
+        shot("1" + std::to_string(level) + "_Play_" + s + "_Outline");
+        {   // One line round the whole cross: joined where the arms meet, and nothing between the keys inside it.
+            int size = Layout::CellSize[level], pitch = size + Layout::CellGap;
+            int x0 = Layout::BoardX[level] + 2 * pitch, y0 = Layout::BoardY[level] + 2 * pitch;
+            uint8_t c = px(x0 - 1, y0 - 1);
+            expect(c == Colour::Outline, "the outline is not joined at the corner");
+            for (int i = 0; i < size; i++) {
+                expect(px(x0 + i, y0 - 1) != c && px(x0 + i, y0 - 2) != c && px(x0 - 1, y0 + i) != c && px(x0 - 2, y0 + i) != c, "a line across the inside of the outline");
+                expect(px(x0 + i, y0 - pitch - 1) == c && px(x0 - pitch - 1, y0 + i) == c && px(x0 - 1, y0 - pitch + i) == c && px(x0 - pitch + i, y0 - 1) == c, "a gap in the outline");
+            }
+        }
+        { int on = 0; for (int i = 0; i < 17; i++) { wait(1); on += play().isOutlineOn(); } expect(on == Constants::OutlineOn, "the outlines do not flash"); }
+        press(A_BUTTON); wait(2); shot("1" + std::to_string(level) + "_Play_" + s + "_Sparks");
+        press(A_BUTTON); moveTo(0, 0);
 
         // To every corner and past it, and every press checked against the rule.
         for (int i = 0; i <= n; i++) press(RIGHT_BUTTON);
@@ -220,6 +261,7 @@ int main(int argc, char **argv) {
 
         // The menu: reset after a move, then the same light again (the
         // original took a move from none here).
+        press(LEFT_BUTTON); moveTo(0, n - 1); shot("1" + std::to_string(level) + "_Play_" + s + "_Outline_Corner");
         moveTo(1, 1); press(A_BUTTON);
         press(START_BUTTON); shot("2" + std::to_string(level) + "_Menu_" + s);
         press(DOWN_BUTTON); shot("23_Menu_Reset"); press(A_BUTTON);
@@ -228,7 +270,33 @@ int main(int argc, char **argv) {
         expect(play().getMoves() == 1, "a move after Reset was not counted as the first");
         press(START_BUTTON); press(UP_BUTTON); press(A_BUTTON); press(SELECT_BUTTON);
         expect(was() != first && play().getMoves() == 0, "New Game did not make a new puzzle");
-        press(START_BUTTON); press(DOWN_BUTTON); press(DOWN_BUTTON); shot("24_Menu_MainMenu"); press(A_BUTTON); wait(1);
+        
+        // Hints, followed to the end: each is one fewer than the last, so the fewest presses.
+        press(START_BUTTON); press(DOWN_BUTTON); press(DOWN_BUTTON); shot("25_Menu_Hint"); press(SELECT_BUTTON);
+        {
+            int left = play().movesLeft(), presses = left;
+            expect(left > 0 && left <= (int)solution(n).size(), "the hint's solution is longer than ours");
+            moveTo(2, 2); wait(20);             // the puzzle has all appeared
+            while (left > 1) {
+                int moves = play().getMoves();
+                press(START_BUTTON); press(A_BUTTON);
+                expect(play().getMoves() == moves + Constants::HintCost && play().getHint().X < n, "no hint");
+                while (play().isOutlineOn()) wait(1);
+                {
+                    Point h = play().getHint(); int size = Layout::CellSize[level], pitch = size + Layout::CellGap;
+                    int left = Layout::BoardX[level] + h.X * pitch - 1, top = Layout::BoardY[level] + h.Y * pitch - 1, red = 0;
+                    for (int i = 1; i <= size; i++)
+                        red += (px(left + i, top) == Colour::Hint) + (px(left + i, top + size + 1) == Colour::Hint) + (px(left, top + i) == Colour::Hint) + (px(left + size + 1, top + i) == Colour::Hint);
+                    expect(red >= size * 2, "the hint is not outlined in red");      // the hand can hide some of it
+                }
+                shot("26_Hint_" + s);
+                moveTo(play().getHint().X, play().getHint().Y); frame(A_BUTTON);
+                shot("27_KeyDown_" + s); frame(0);
+                expect(play().getHint().X == Point::None && play().movesLeft() == --left, "the hint did not help");
+            }
+            printf("  solved by hints, all but the last of %d presses\n", presses);
+        }
+        press(START_BUTTON); press(DOWN_BUTTON); shot("24_Menu_MainMenu"); press(A_BUTTON); wait(1);
         expect(state() == GameStateType::TitleScreen, "Main Menu did not leave");
 
         // Solve six: each score is put in its place in the table.
@@ -241,7 +309,14 @@ int main(int argc, char **argv) {
             int tunes = audio::melodies;
             int moves = solve(n);
             expect(audio::melodies == tunes + 1, "no tune for solving it");
-            shot("3" + std::to_string(level) + "_Solved_" + s);
+            if (g == 1) {
+                int fw = audio::sfxCount[2];
+                std::string w = "3" + std::to_string(level) + "_Solved_" + s;
+                wait(1); shot(w + "_a"); wait(6); shot(w + "_b"); wait(12); shot(w + "_c"); wait(20); shot(w + "_d");
+                wait(300); shot(w + "_e");
+                expect(audio::sfxCount[2] > fw, "no fireworks");
+            }
+            expect(fx::shakes > 0, "no shake");
             press(A_BUTTON); wait(1);
             expect(state() == GameStateType::HighScore, "A did not go on to the high scores");
             int place = 0; while (place < 5 && moves > old[place]) place++;
@@ -256,10 +331,12 @@ int main(int argc, char **argv) {
                 press(UP_BUTTON);   expect(cookie->initials[level][place][0] == 0, "up to _");
                 enter(1 + g, 27 + g, 26);
                 while (chgame.frameCount % 32 != 20) wait(1);
+                wait(64); while (chgame.frameCount % 32 != 20) wait(1);
                 shot("41_Entered_Initials");
                 int stores = save::stores;
                 press(A_BUTTON); wait(1);
                 expect(save::stores == stores + 1, "the score was not saved");
+                shot("41b_Entered_Bang");
                 expect(cookie->initials[level][place][1] == 27 + g, "the initials are not in the table");
             }
             shot("42_HighScore_" + s);
@@ -279,7 +356,8 @@ int main(int argc, char **argv) {
         for (int i = 0; i < 300; i++) { auto s = solution(sizes[level]); expect(!s.empty(), "a puzzle already solved"); seen.insert(s); press(A_BUTTON); }
         printf("  %s: %zu different of 300\n", names[level], seen.size());
         expect(seen.size() > 280, "the puzzles repeat");
-        press(DOWN_BUTTON); press(DOWN_BUTTON); press(A_BUTTON); wait(1);
+        press(DOWN_BUTTON); press(DOWN_BUTTON); press(DOWN_BUTTON); press(A_BUTTON); wait(1);
+        expect(state() == GameStateType::TitleScreen, "Main Menu did not leave");
     }
 
     printf("Turned off and on:\n");

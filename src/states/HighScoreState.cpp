@@ -1,5 +1,7 @@
 #include "HighScoreState.h"
 #include "../images/Images.h"
+#include "../effects/Effects.h"
+#include "../sounds/Sound.h"
 #include "../utils/Utils.h"
 
 
@@ -9,6 +11,7 @@
 void HighScoreState::activate() {
 
     this->cursor = 0;
+    Effects::clear();
 
 }
 
@@ -21,6 +24,8 @@ GameStateType HighScoreState::update(GameStateType currentState, GameCookie *coo
     uint8_t index = cookie->getLastMovesIndex();
 
     if (index != Constants::NoScore) {
+
+        if (chgame.frameCount % (index == 0 ? 3 : 7) == 0) Effects::confetti();     // the more, the better the score
 
         uint8_t *initials = cookie->initials[cookie->level][index];
         uint8_t &letter = initials[this->cursor];
@@ -35,6 +40,11 @@ GameStateType HighScoreState::update(GameStateType currentState, GameCookie *coo
 
             cookie->setLastMoves(Constants::NoMoves);
             cookie->saveCookie();
+
+            uint8_t rowY = Layout::ScoreY + (index * Layout::ScoreSpacing) + 4;
+            Effects::explosion(Layout::ScoreNameX + 12, rowY, 30);
+            Effects::explosion(Layout::ScoreMovesX + 12, rowY, 30);
+            Sound::explosion();
 
         }
 
@@ -60,6 +70,7 @@ void HighScoreState::render(GameCookie *cookie) {
     uint8_t level = cookie->level;
 
     Utils::sprite(Images::HighScore, 0, 0);
+    Effects::render();                      // behind the letters
 
     if (index != Constants::NoScore) {
 
@@ -77,24 +88,30 @@ void HighScoreState::render(GameCookie *cookie) {
 
         uint8_t rowY = Layout::ScoreY + (y * Layout::ScoreSpacing);
 
+        // The best score is gold; a new one runs through the colours.
+
+        const Utils::Remap gold(Colour::White, Colour::Yellow);
+        const Utils::Remap party(Colour::White, Effects::brightColour(chgame.frameCount / 6));
+        const uint8_t *remap = (y == index ? party.colours : y == 0 ? gold.colours : nullptr);
+
         uint8_t digits[4];
         Utils::extractDigits(digits, cookie->moves[level][y]);
 
         for (uint8_t x = 0; x < 4; x++) {
-            Utils::sprite(Images::Font[digits[3 - x] + Constants::FontZero], Layout::ScoreMovesX + (x * Layout::LetterSpacing), rowY);
+            Utils::sprite(Images::Font[digits[3 - x] + Constants::FontZero], Layout::ScoreMovesX + (x * Layout::FigureSpacing), rowY, remap);
         }
 
         for (uint8_t x = 0; x < Constants::Initials; x++) {
 
             if (y == index && x == this->cursor && !flash) continue;        // the letter being chosen flashes
-            Utils::sprite(Images::Font[cookie->initials[level][y][x]], Layout::ScoreNameX + (x * Layout::LetterSpacing), rowY);
+            Utils::sprite(Images::Font[cookie->initials[level][y][x]], Layout::ScoreNameX + (x * Layout::LetterSpacing), rowY, remap);
 
         }
 
         if (y == index) {
 
-            Utils::sprite(Images::HighScore_Marker, Layout::MarkerLeftX, rowY);
-            Utils::sprite(Images::HighScore_Marker, Layout::MarkerRightX, rowY);
+            Utils::sprite(Images::HighScore_Marker, Layout::MarkerLeftX, rowY - 1);
+            Utils::sprite(Images::HighScore_Marker, Layout::MarkerRightX, rowY - 1);
 
         }
 

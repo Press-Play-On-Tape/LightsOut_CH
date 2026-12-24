@@ -4,20 +4,30 @@
 //  Sound on CHGame's buzzer.
 //
 //  The Pokitto original streamed two recordings from its SD card (lights1.raw
-//  from the splash on, lights2.raw when a puzzle is solved: original/Banner
+//  from the splash on, lights2.raw when a puzzle is solved: LightsOut_Pokitto/Banner
 //  and Icons for POP/music/) and played one sample, a light switch. CHGame
 //  plays one note at a time, so the two tunes here are short ones written for
-//  it, not the recordings, and the switch is a click of two steps.
+//  it, not the recordings, and the switch is a click and a note.
 // -----------------------------------------------------------------------------
 
 #include <CHGame.h>
 
 namespace Sounds {
 
-    AUDIO_STEPS(SWITCH) = { AUDIO_STEP(2400, 1500, 10), AUDIO_REST(14), AUDIO_STEP(1100, 600, 16) };
+    AUDIO_STEPS(SWITCH) = { AUDIO_STEP(2400, 1500, 8), AUDIO_STEP(520, 520, 90) };          // a click, then a note
+    AUDIO_STEPS(HINT) = { AUDIO_STEP(780, 780, 60), AUDIO_STEP(1040, 1040, 60), AUDIO_STEP(1560, 1560, 100) };
 
+    AUDIO_STEPS(EXPLOSION) = { AUDIO_STEP(900, 200, 50), AUDIO_STEP(420, 100, 90), AUDIO_STEP(200, 60, 130) };
+    AUDIO_STEPS(POP) = { AUDIO_STEP(1600, 400, 24), AUDIO_REST(16), AUDIO_STEP(700, 200, 20) };
+    AUDIO_STEPS(LAMP) = { AUDIO_STEP(300, 160, 20), AUDIO_REST(20), AUDIO_STEP(120, 120, 60) };
+
+    // In the order Sound.cpp numbers them.
     static const audio::Effect EFFECTS[] = {
         AUDIO_EFFECT(SWITCH, 1),
+        AUDIO_EFFECT(EXPLOSION, 3),
+        AUDIO_EFFECT(POP, 0 | audio::SOFT),
+        AUDIO_EFFECT(LAMP, 1),
+        AUDIO_EFFECT(HINT, 2),
     };
 
     // (MIDI note, length) pairs, 0 = a rest.

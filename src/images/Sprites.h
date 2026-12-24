@@ -18,8 +18,8 @@ namespace Images {
     constexpr uint8_t Background_Width = 128, Background_Height = 128;
     extern const uint8_t Congratulations[];             // 128 x 30
     constexpr uint8_t Congratulations_Width = 128, Congratulations_Height = 30;
-    extern const uint8_t EnterInitials[];               // 94 x 22
-    constexpr uint8_t EnterInitials_Width = 94, EnterInitials_Height = 22;
+    extern const uint8_t EnterInitials[];               // 61 x 18
+    constexpr uint8_t EnterInitials_Width = 61, EnterInitials_Height = 18;
     extern const uint8_t Font_00[];                     // 8 x 8
     extern const uint8_t Font_01[];                     // 8 x 8
     extern const uint8_t Font_02[];                     // 8 x 8
@@ -67,30 +67,32 @@ namespace Images {
     constexpr uint8_t HighScore_Width = 128, HighScore_Height = 128;
     extern const uint8_t HighScore_Marker[];            // 3 x 8
     constexpr uint8_t HighScore_Marker_Width = 3, HighScore_Marker_Height = 8;
-    extern const uint8_t LevelText_Easy[];              // 82 x 12
-    constexpr uint8_t LevelText_Easy_Width = 82, LevelText_Easy_Height = 12;
-    extern const uint8_t LevelText_Hard[];              // 82 x 12
-    constexpr uint8_t LevelText_Hard_Width = 82, LevelText_Hard_Height = 12;
-    extern const uint8_t LevelText_Normal[];            // 82 x 12
-    constexpr uint8_t LevelText_Normal_Width = 82, LevelText_Normal_Height = 12;
-    extern const uint8_t Menu[];                        // 76 x 60
-    constexpr uint8_t Menu_Width = 76, Menu_Height = 60;
-    extern const uint8_t Menu_MainMenu[];               // 66 x 15
-    constexpr uint8_t Menu_MainMenu_Width = 66, Menu_MainMenu_Height = 15;
-    extern const uint8_t Menu_NewGame[];                // 66 x 15
-    constexpr uint8_t Menu_NewGame_Width = 66, Menu_NewGame_Height = 15;
-    extern const uint8_t Menu_Reset[];                  // 66 x 15
-    constexpr uint8_t Menu_Reset_Width = 66, Menu_Reset_Height = 15;
+    extern const uint8_t LevelText_Easy[];              // 82 x 13
+    constexpr uint8_t LevelText_Easy_Width = 82, LevelText_Easy_Height = 13;
+    extern const uint8_t LevelText_Hard[];              // 82 x 13
+    constexpr uint8_t LevelText_Hard_Width = 82, LevelText_Hard_Height = 13;
+    extern const uint8_t LevelText_Normal[];            // 82 x 13
+    constexpr uint8_t LevelText_Normal_Width = 82, LevelText_Normal_Height = 13;
+    extern const uint8_t Menu[];                        // 72 x 61
+    constexpr uint8_t Menu_Width = 72, Menu_Height = 61;
+    extern const uint8_t Menu_Hint[];                   // 64 x 12
+    constexpr uint8_t Menu_Hint_Width = 64, Menu_Hint_Height = 12;
+    extern const uint8_t Menu_MainMenu[];               // 64 x 12
+    constexpr uint8_t Menu_MainMenu_Width = 64, Menu_MainMenu_Height = 12;
+    extern const uint8_t Menu_NewGame[];                // 64 x 12
+    constexpr uint8_t Menu_NewGame_Width = 64, Menu_NewGame_Height = 12;
+    extern const uint8_t Menu_Reset[];                  // 64 x 12
+    constexpr uint8_t Menu_Reset_Width = 64, Menu_Reset_Height = 12;
     extern const uint8_t Splash_Arrow[];                // 5 x 8
     constexpr uint8_t Splash_Arrow_Width = 5, Splash_Arrow_Height = 8;
     extern const uint8_t Splash_PPOT[];                 // 65 x 32
     constexpr uint8_t Splash_PPOT_Width = 65, Splash_PPOT_Height = 32;
     extern const uint8_t Splash_Spindle[];              // 2 x 8
     constexpr uint8_t Splash_Spindle_Width = 2, Splash_Spindle_Height = 8;
-    extern const uint8_t Tile_Easy_Off[];               // 20 x 20
-    constexpr uint8_t Tile_Easy_Off_Width = 20, Tile_Easy_Off_Height = 20;
-    extern const uint8_t Tile_Easy_On[];                // 20 x 20
-    constexpr uint8_t Tile_Easy_On_Width = 20, Tile_Easy_On_Height = 20;
+    extern const uint8_t Tile_Easy_Off[];               // 19 x 19
+    constexpr uint8_t Tile_Easy_Off_Width = 19, Tile_Easy_Off_Height = 19;
+    extern const uint8_t Tile_Easy_On[];                // 19 x 19
+    constexpr uint8_t Tile_Easy_On_Width = 19, Tile_Easy_On_Height = 19;
     extern const uint8_t Tile_Hard_Off[];               // 10 x 10
     constexpr uint8_t Tile_Hard_Off_Width = 10, Tile_Hard_Off_Height = 10;
     extern const uint8_t Tile_Hard_On[];                // 10 x 10
@@ -101,8 +103,8 @@ namespace Images {
     constexpr uint8_t Tile_Normal_On_Width = 13, Tile_Normal_On_Height = 13;
     extern const uint8_t Title[];                       // 128 x 112
     constexpr uint8_t Title_Width = 128, Title_Height = 112;
-    extern const uint8_t Top5Scores[];                  // 109 x 8
-    constexpr uint8_t Top5Scores_Width = 109, Top5Scores_Height = 8;
+    extern const uint8_t Top5Scores[];                  // 70 x 7
+    constexpr uint8_t Top5Scores_Width = 70, Top5Scores_Height = 7;
 
     // The sheets: their frames, in order (SHEETS in scripts/make_art.py).
 

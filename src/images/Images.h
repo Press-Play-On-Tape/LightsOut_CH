@@ -14,7 +14,7 @@ namespace Images {
 
     static const uint8_t * const Hands[] = { Hand, Hand_Small, Hand_Small, };
 
-    static const uint8_t * const Menu_Options[] = { Menu_NewGame, Menu_Reset, Menu_MainMenu, };
+    static const uint8_t * const Menu_Options[] = { Menu_NewGame, Menu_Reset, Menu_Hint, Menu_MainMenu, };
 
     static const uint8_t * const LevelTexts[] = { LevelText_Easy, LevelText_Normal, LevelText_Hard, };
 

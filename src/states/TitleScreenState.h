@@ -5,6 +5,10 @@
 
 class TitleScreenState {
 
+    private:
+
+        uint16_t counter = 0;               // frames since the title came up
+
     public:
 
         void activate();

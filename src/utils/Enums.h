@@ -21,6 +21,7 @@ enum class ControlMode : uint8_t {
 enum class MenuOption : uint8_t {
     NewGame,
     Reset,
+    Hint,
     MainMenu,
 };
 

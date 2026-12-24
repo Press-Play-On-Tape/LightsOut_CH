@@ -56,30 +56,44 @@ build() {
     esac
   }
 
+  # Up to JOBS compiles at once; settle waits for them, and stops if any failed.
+  pids=""; running=0
+  settle() {
+    for pid in $pids; do wait "$pid" || { echo "$board: a file did not compile"; exit 1; }; done
+    pids=""; running=0
+  }
+  start() {
+    compile "$@" &
+    pids="$pids $!"; running=$((running + 1))
+    if [ "$running" -ge "${JOBS:-3}" ]; then settle; fi
+  }
+
   # The core (every source under cores/arduino) and the variant: core.a.
-  n=0
   for f in $(find "$C" "$V" -name '*.c' -o -name '*.cpp' -o -name '*.S'); do
-    n=$((n + 1)); compile "$f" "$OBJ/core/$n_$(basename "$f").o" ""
+    start "$f" "$OBJ/core/$(basename "$f").o" ""
   done
+  settle
   "$BIN/riscv-none-embed-gcc-ar" rcs "$OBJ/core.a" "$OBJ"/core/*.o
 
   # The libraries (dot_a_linkage: each an archive), from their src/.
   for lib in CHGame CHGfx; do
     for f in $(find "$P/libraries/$lib/src" -name '*.c' -o -name '*.cpp'); do
-      compile "$f" "$OBJ/$lib/$(basename "$f").o" "$LIBINC"
+      start "$f" "$OBJ/$lib/$(basename "$f").o" "$LIBINC"
     done
+    settle
     "$BIN/riscv-none-embed-gcc-ar" rcs "$OBJ/$lib.a" "$OBJ/$lib"/*.o
   done
 
   # The sketch: the .ino (as the IDE makes it, with Arduino.h first) and src/.
   { echo '#include <Arduino.h>'; echo "#line 1 \"$ROOT/$NAME.ino\""; cat "$ROOT/$NAME.ino"; } > "$OBJ/sketch/$NAME.ino.cpp"
   objs="$OBJ/sketch/$NAME.ino.cpp.o"
-  compile "$OBJ/sketch/$NAME.ino.cpp" "$objs" "$LIBINC -I$ROOT $GAMEFLAGS"
+  start "$OBJ/sketch/$NAME.ino.cpp" "$objs" "$LIBINC -I$ROOT $GAMEFLAGS"
   for f in $(cd "$ROOT" && find src -name '*.cpp' -o -name '*.c'); do
     o="$OBJ/sketch/$(echo "$f" | tr / _).o"
-    compile "$ROOT/$f" "$o" "$LIBINC -I$ROOT -I$ROOT/$(dirname "$f") $GAMEFLAGS"
+    start "$ROOT/$f" "$o" "$LIBINC -I$ROOT -I$ROOT/$(dirname "$f") $GAMEFLAGS"
     objs="$objs $o"
   done
+  settle
 
   # Link (recipe.c.combine.pattern), then the .bin and .hex.
   "$BIN/riscv-none-embed-g++" $EXTRA -T "$SY/SRC/Ld/link_chgame_app.ld" -nostartfiles -Xlinker --gc-sections \

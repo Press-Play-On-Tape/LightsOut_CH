@@ -18,7 +18,11 @@
 
 #include "Game.h"
 
+#include <CHGame.h>
+#include "utils/Palettes.h"
+
 #include "states/States.h"
+#include "effects/Effects.h"
 #include "sounds/Sound.h"
 
 
@@ -31,6 +35,8 @@ void Game::setup(GameCookie *cookie) {
 }
 
 void Game::loop(void) {
+
+    Effects::update();
 
     switch (this->currentState) {
 
@@ -77,5 +83,8 @@ void Game::loop(void) {
         default: break;    
 
     }
+
+    fx::applyShake(0, Layout::Screen - 1, Colour::Black);
+    fx::shakeTick();
 
 }

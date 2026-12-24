@@ -20,7 +20,7 @@ then run:
 # (name, (r, g, b)), by palette index.
 GAME = [
     ("black",       (0x00, 0x00, 0x00)),    #  0
-    ("navy",        (0x22, 0x33, 0x55)),    #  1  the background
+    ("navy",        (0x22, 0x33, 0x55)),    #  1  the background, the keys' edges
     ("burgundy",    (0x77, 0x22, 0x55)),    #  2  the menu's highlight, OUT's shadow
     ("beam",        (0x77, 0x66, 0x11)),    #  3  the spotlight's beam
     ("amber",       (0xBB, 0x77, 0x44)),    #  4  OUT's shadow in the beam
@@ -31,9 +31,9 @@ GAME = [
     ("orange",      (0xFF, 0xAA, 0x00)),    #  9  OUT in the beam
     ("yellow",      (0xFF, 0xEE, 0x22)),    # 10  the pool of light
     ("tan",         (0xCC, 0xAA, 0x99)),    # 11  the panels' inner edge
-    ("blue",        (0x22, 0xAA, 0xFF)),    # 12  (spare)
+    ("blue",        (0x22, 0xAA, 0xFF)),    # 12
     ("white",       (0xFF, 0xFF, 0xFF)),    # 13  the letters and figures
-    ("pink",        (0xFF, 0x77, 0xAA)),    # 14  (spare)
+    ("pink",        (0xFF, 0x77, 0xAA)),    # 14
     ("clear",       (0xFF, 0x00, 0xFF)),    # 15  see-through: never drawn
 ]
 

@@ -4,8 +4,7 @@
 //
 // Press a light and it changes, with the ones beside, above and below it.
 // Turn them all off in as few moves as you can: 5 x 5, 7 x 7 or 9 x 9. The
-// original is Press Play On Tape's Lights Out for the Pokitto (its files are
-// kept in original/).
+// original is Press Play On Tape's Lights Out for the Pokitto.
 //
 // The game is in src/, with the original's files and names. The art is in
 // art/*.png, at the size it is drawn: edit those, then run

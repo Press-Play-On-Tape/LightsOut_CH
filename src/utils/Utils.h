@@ -51,9 +51,25 @@ namespace Utils {
 
     // --- drawing -----------------------------------------------------------------
 
-    static inline void sprite(const uint8_t *image, int16_t x, int16_t y) {
-        sprite4(image, x, y);
+    static inline void sprite(const uint8_t *image, int16_t x, int16_t y, const uint8_t *remap = nullptr) {
+        sprite4(image, x, y, remap);
     }
+
+    // A sprite with one or two of its colours changed.
+    struct Remap {
+
+        uint8_t colours[16];
+
+        Remap(uint8_t from, uint8_t to) {
+            for (uint8_t i = 0; i < 16; i++) this->colours[i] = i;
+            this->colours[from] = to;
+        }
+
+        Remap(uint8_t from, uint8_t to, uint8_t from2, uint8_t to2) : Remap(from, to) {
+            this->colours[from2] = to2;
+        }
+
+    };
 
     // Extract individual digits, the units first.
     template <size_t size> void extractDigits(uint8_t (&buffer)[size], uint16_t value) {

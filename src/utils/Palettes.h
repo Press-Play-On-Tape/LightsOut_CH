@@ -53,6 +53,26 @@ namespace Palettes {
 namespace Colour {
 
     constexpr uint8_t Black = 0;
-    constexpr uint8_t Moves = 6;                // "Moves: 000"
+    constexpr uint8_t Navy = 1;
+    constexpr uint8_t Burgundy = 2;
+    constexpr uint8_t Beam = 3;
+    constexpr uint8_t Amber = 4;
+    constexpr uint8_t DarkGrey = 5;
+    constexpr uint8_t LightGrey = 6;
+    constexpr uint8_t Paper = 7;
+    constexpr uint8_t Red = 8;
+    constexpr uint8_t Orange = 9;
+    constexpr uint8_t Yellow = 10;
+    constexpr uint8_t Tan = 11;
+    constexpr uint8_t Blue = 12;
+    constexpr uint8_t White = 13;
+    constexpr uint8_t Pink = 14;
+
+    // The lights look as they do in art/Tile_*.png. These are for what the
+    // code adds as they change, and the lines round them.
+    constexpr uint8_t Flash = Yellow;           // a light's face as it comes on, and its sparks
+    constexpr uint8_t Fade = LightGrey;         // ... as it goes out, and its embers
+    constexpr uint8_t Outline = Blue;           // flashes round the lights the next press will change
+    constexpr uint8_t Hint = Red;               // the outline of the light to press
 
 }

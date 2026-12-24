@@ -39,6 +39,8 @@ extern HostChGame chgame;
 #define GFX_FB_STRIDE (GFX_W / 2)
 extern uint8_t gfx_fb[GFX_FB_STRIDE * GFX_H];
 void gfx_clear(uint8_t c);
+uint8_t gfx_getPixel(int x, int y);
+void gfx_line(int x0, int y0, int x1, int y1, uint8_t c);
 void gfx_pixel(int x, int y, uint8_t c);
 void gfx_hline(int x, int y, int w, uint8_t c);
 void gfx_vline(int x, int y, int h, uint8_t c);
@@ -58,6 +60,7 @@ namespace audio {
     extern int sfxCount[16], melodies;
     inline void begin(const Effect *, uint8_t, bool = true) {}
     inline void sfx(uint8_t id) { sfxCount[id & 15]++; }
+    inline void sfx(uint8_t id, uint8_t semitones) { if (semitones > 12) abort(); sfx(id); }
     template <class E> inline void sfx(E e) { sfx((uint8_t)e); }
     inline void melody(const Melody &, bool = true) { melodies++; }
     inline void update() {}
@@ -78,4 +81,16 @@ namespace pal {
     extern const uint16_t *current;
     inline void init(const uint16_t *p) { current = p; }
     inline void setCycling(bool) {}
+}
+
+#include <math.h>
+namespace fx {
+    inline uint32_t rnd() { static uint32_t s = 0x1234567u; s ^= s << 13; s ^= s >> 17; s ^= s << 5; return s; }
+    inline int rndRange(int lo, int hi) { return hi <= lo ? lo : lo + (int)(rnd() % (uint32_t)(hi - lo)); }
+    inline int isin(int a) { return (int)lround(256 * sin((a & 255) * M_PI / 128)); }
+    inline int icos(int a) { return isin(a + 64); }
+    extern int shakes;                          // counted, not drawn: the shots stay still
+    inline void shake(uint8_t, uint8_t) { shakes++; }
+    inline void applyShake(int, int, int = -1) {}
+    inline void shakeTick() {}
 }
